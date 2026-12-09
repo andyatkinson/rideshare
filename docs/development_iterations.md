@@ -203,7 +203,7 @@ TripSearch -> User : Respond with matching Trips
 
 ## Iteration 7
 
-Dockerize the application. <https://docs.docker.com/compose/rails/>
+Dockerize the application. <https://docs.docker.com/compose/gettingstarted/>
 
 * Change the `database.yml` and set the `host: db`
 * Install `yarn`
